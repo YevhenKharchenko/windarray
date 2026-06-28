@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://lowprofile.site/sitemap.xml
+Sitemap: https://windarray.pro/sitemap.xml

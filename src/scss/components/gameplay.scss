@@ -5,134 +5,169 @@
 
 .gameplay-section-wrapper {
   padding-top: 48px;
+  padding-bottom: 48px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
 
   @include media(desktop) {
     padding-top: 100px;
+    padding-bottom: 100px;
     max-width: 1440px;
   }
 }
 
 .gameplay-container {
-  padding: 0;
-
   @include media(desktop) {
-  }
-}
-
-.gameplay-title-wrapper {
-  padding: 0 16px;
-  margin-bottom: 32px;
-
-  @include media(desktop) {
-    padding: 0 72px;
   }
 }
 
 .gameplay-title {
-  text-align: center;
-
   @include media(desktop) {
   }
 }
 
-.gameplay-top-text {
-  font-family: 'Nunito Sans', sans-serif;
+.gameplay-text {
+  font-family: 'Quicksand', sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
   text-align: center;
-  color: #171a32;
+  color: #131739;
+  margin-bottom: 24px;
 
   @include media(desktop) {
+    max-width: 586px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 48px;
   }
 }
 
 .gameplay-content-wrapper {
-  padding: 0 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-
   @include media(desktop) {
-    padding: 0 72px;
-    flex-direction: row;
-    justify-content: center;
-    align-items: stretch;
-    gap: 32px;
-  }
-}
-
-.gameplay-img {
-  margin-left: auto;
-  margin-right: auto;
-
-  @include media(desktop) {
-    min-width: 502px;
-    margin: 0;
   }
 }
 
 .gameplay-list {
-  background: #004576;
-  border-radius: 8px;
-  padding: 40px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 12px;
+  margin-bottom: 24px;
 
   @include media(desktop) {
+    flex-direction: row;
     justify-content: center;
-    max-width: 336px;
+    align-items: stretch;
+    margin-bottom: 48px;
   }
 }
 
 .gameplay-list-item {
+  background: #ff4485;
+  border-radius: 24px;
+  padding: 32px;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 8px;
+  min-height: 256px;
+
+  &:nth-child(1) {
+    .gameplay-item-text {
+      max-width: 255px;
+
+      @include media(desktop) {
+        max-width: max-content;
+      }
+    }
+  }
+
+  @include media(desktop) {
+    width: 100%;
+    max-width: 378px;
+  }
+}
+
+.gameplay-icon-wrapper {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  min-width: 64px;
+  height: 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
 
   @include media(desktop) {
   }
 }
 
-.gameplay-item-img {
+.gameplay-item-title {
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.16667;
+  text-align: center;
+  color: #121427;
+  margin-bottom: 4px;
+
   @include media(desktop) {
   }
 }
 
 .gameplay-item-text {
-  font-family: 'Nunito Sans', sans-serif;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #d1e4fb;
-
-  @include media(desktop) {
-  }
-}
-
-.gameplay-bottom-text {
-  background: #fff200;
-  border: 2px dashed #ffa841;
-  padding: 46px;
-  font-family: 'Nunito Sans', sans-serif;
-  font-style: italic;
+  font-family: 'Quicksand', sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
   text-align: center;
-  color: #171a32;
-  margin-top: 32px;
+  color: #131739;
 
   @include media(desktop) {
   }
 }
 
-.gameplay-text-br {
+.gameplay-bottom-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
   @include media(desktop) {
-    display: none;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+  }
+}
+
+.gameplay-bottom-list-item {
+  background: #d8e7fe;
+  border-radius: 12px;
+  padding: 8px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  @include media(desktop) {
+    width: 100%;
+    max-width: 328px;
+  }
+}
+
+.star-icon {
+  min-width: 18px;
+
+  @include media(desktop) {
+  }
+}
+
+.gameplay-bottom-item-text {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.42857;
+  color: #131739;
+
+  @include media(desktop) {
   }
 }

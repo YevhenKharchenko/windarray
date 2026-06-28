@@ -23,75 +23,44 @@
 }
 
 .cta-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+
   @include media(desktop) {
+    flex-direction: row;
+    align-items: start;
+    justify-content: center;
+    gap: 64px;
   }
 }
 
 .cta-img {
-  margin-left: auto;
-  margin-right: auto;
-  margin-bottom: 32px;
-
   @include media(desktop) {
+    min-width: 140px;
   }
 }
 
-.cta-title {
-  text-align: center;
-  margin-bottom: 32px;
+.cta-text-wrapper {
+  @include media(desktop) {
+    width: 100%;
+    max-width: 621px;
+  }
+}
 
+.cta-subtitle {
   @include media(desktop) {
   }
 }
 
 .cta-text {
-  font-family: 'Nunito Sans', sans-serif;
+  font-family: 'Quicksand', sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
   text-align: center;
-  color: #171a32;
-  margin-bottom: 32px;
-
-  @include media(desktop) {
-    max-width: 675px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
-
-.cta-link {
-  background: #6c0;
-  border-radius: 8px;
-  padding: 16px 28px;
-  font-family: 'Nunito Sans', sans-serif;
-  font-weight: 700;
-  font-size: 16px;
-  line-height: 1;
-  letter-spacing: 0.04em;
-  text-align: center;
-  color: #171a32;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-bottom: 32px;
-
-  @include media(desktop) {
-    padding: 16px 40px;
-    max-width: max-content;
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
-
-.cta-bottom-text {
-  font-family: 'Nunito Sans', sans-serif;
-  font-style: italic;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 1.5;
-  text-align: center;
-  color: #171a32;
+  color: #131739;
 
   @include media(desktop) {
   }

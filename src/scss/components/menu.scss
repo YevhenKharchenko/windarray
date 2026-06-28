@@ -1,5 +1,5 @@
 .context-menu {
-  background: linear-gradient(90deg, #c6fcff 0%, #fff4eb 100%);
+  background: #00b8d9;
   width: 100%;
   height: 100%;
   margin: 0 auto;
@@ -32,6 +32,7 @@
 }
 
 .close-icon {
+  stroke: #121427;
 }
 
 .context-nav {
@@ -41,44 +42,21 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
+  gap: 16px;
 }
 
 .context-list-item {
 }
 
 .context-list-link {
-  font-family: 'Nunito Sans', sans-serif;
+  font-family: 'Quicksand', sans-serif;
   font-weight: 600;
-  font-size: 16px;
-  line-height: 1.625;
-  color: #171a32;
+  font-size: 15px;
+  line-height: 1.46667;
+  color: #121427;
   transition: color 0.3s ease-in-out;
 
   &:active {
-  }
-}
-
-.context-cta-link {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid #6c0;
-  border-radius: 8px;
-  padding: 8px 24px;
-  font-family: 'Nunito Sans', sans-serif;
-  font-weight: 700;
-  font-size: 16px;
-  line-height: 1;
-  letter-spacing: 0.04em;
-  text-align: center;
-  color: #171a32;
-  max-width: max-content;
-  margin-left: auto;
-  margin-right: auto;
-  margin-top: 12px;
-
-  @include media(desktop) {
   }
 }
 

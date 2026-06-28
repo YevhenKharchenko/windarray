@@ -1,5 +1,5 @@
 .footer {
-  background: #632900;
+  background: #2b096a;
   padding-top: 48px;
   padding-bottom: 16px;
 
@@ -24,65 +24,35 @@
 
 .footer-logo-link {
   display: flex;
-  flex-direction: column;
   align-items: start;
-  gap: 4px;
-  font-family: 'Baloo', sans-serif;
-  font-weight: 400;
-  font-size: 32px;
-  line-height: 1.1875;
-  letter-spacing: -0.03em;
-  text-align: center;
-  color: #d1e4fb;
+  gap: 12px;
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1;
+  color: #ca0ae3;
   max-width: max-content;
   margin-bottom: 100px;
 
   @include media(desktop) {
     margin-bottom: 0;
-  }
-}
-
-.footer-link-img-wrapper {
-  display: flex;
-  gap: 12px;
-
-  @include media(desktop) {
-  }
-}
-
-.footer-logo-text {
-  font-family: 'Nunito Sans', sans-serif;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #d1e4fb;
-
-  @include media(desktop) {
-  }
-}
-
-.footer-text {
-  font-family: 'Nunito Sans', sans-serif;
-  font-weight: 600;
-  font-size: 16px;
-  line-height: 1.625;
-  color: #d1e4fb;
-  margin-bottom: 12px;
-
-  @include media(desktop) {
-    margin-bottom: 0;
+    order: 1;
   }
 }
 
 .footer-nav {
+  margin-bottom: 8px;
+
   @include media(desktop) {
+    margin-bottom: 0;
+    order: 3;
   }
 }
 
 .footer-list {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
 
   @include media(desktop) {
   }
@@ -97,12 +67,24 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: 'Nunito Sans', sans-serif;
-  font-weight: 600;
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
   font-size: 16px;
-  line-height: 1.625;
-  color: #d1e4fb;
+  line-height: 1.5;
+  color: #ca0ae3;
 
   @include media(desktop) {
+  }
+}
+
+.footer-text {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.42857;
+  color: #ca0ae3;
+
+  @include media(desktop) {
+    order: 2;
   }
 }
